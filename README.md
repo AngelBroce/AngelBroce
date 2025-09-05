@@ -1,16 +1,14 @@
-## Hi there 👋
+## 📈 Estadísticas de GitHub
 
-<!--
-**AngelBroce/AngelBroce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+ <img src="https://github-readme-stats.vercel.app/api?username=ElvisHerrera&show_icons=true&theme=radical&cache_seconds=1800" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ElvisHerrera&layout=compact&theme=radical&cache_seconds=1800" alt="Top Languages" />
+</p>
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=ElvisHerrera&theme=radical)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ElvisHerrera&theme=radical)
+
+</div>
